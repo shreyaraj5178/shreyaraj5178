@@ -1,30 +1,30 @@
 <div align="center">
 
-  <!-- Live Animated Waving Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=9D174D&height=180&section=header&text=Shreya%20Raj&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20at%20KIIT%20-%20Web%20Dev%20and%20Software%20Engineering&descAlignY=62&descSize=18" width="100%" />
+  <!-- Live Animated Waving Banner (Light Blue) -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=7DD3FC&height=180&section=header&text=Shreya%20Raj&fontSize=55&fontColor=1E3A8A&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20at%20KIIT%20-%20Web%20Dev%20and%20Software%20Engineering&descAlignY=62&descSize=18" width="100%" />
 
-  <!-- Live Typing Effect -->
+  <!-- Live Typing Effect (Pastel Pink) -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=9D174D&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Shreya+Raj+%E2%9C%A8;Building+clean+web+experiences+%F0%9F%92%BB;Exploring+HTML%2C+CSS%2C+Python%2C+SQL+%26+C;Learning+%26+improving+one+commit+at+a+time+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=F472B6&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Shreya+Raj+%E2%9C%A8;Building+clean+web+experiences+%F0%9F%92%BB;Exploring+HTML%2C+CSS%2C+Python%2C+SQL+%26+C;Learning+%26+improving+one+commit+at+a+time+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 
   <br><br>
 
-  <!-- Social & Connect Badges -->
+  <!-- Social & Connect Badges (Blue, Light Blue & Pastel Pink) -->
   <a href="https://github.com/shreyaraj5178">
-    <img src="https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-1E3A8A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/shreya-raj01">
-    <img src="https://img.shields.io/badge/LinkedIn-9D174D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-38BDF8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/by.shreya_/">
-    <img src="https://img.shields.io/badge/Instagram-DB2777?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-F9A8D4?style=for-the-badge&logo=instagram&logoColor=1E3A8A" alt="Instagram" />
   </a>
   <a href="https://youtube.com/@by.shreya">
-    <img src="https://img.shields.io/badge/YouTube-7E22CE?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+    <img src="https://img.shields.io/badge/YouTube-60A5FA?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
   <a href="mailto:shreyaraj5178@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-BE185D?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Gmail-FBCFE8?style=for-the-badge&logo=gmail&logoColor=1E3A8A" alt="Gmail" />
   </a>
 
   <br><br>
