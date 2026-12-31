@@ -1,12 +1,7 @@
 <div align="center">
 
-  <!-- Soft Baby Pink Live Waving Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FCE7F3&height=180&section=header&text=Shreya%20Raj&fontSize=55&fontColor=BE185D&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20at%20KIIT%20-%20Web%20Dev%20and%20Software%20Engineering&descAlignY=62&descSize=18" width="100%" />
-
-  <!-- Soft Baby Pink Live Typing Effect -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=FBCFE8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Shreya+Raj;Building+clean+web+experiences;Exploring+HTML%2C+CSS%2C+Python%2C+SQL+and+C;Learning+and+growing+every+day" alt="Typing SVG" />
-  </a>
+  <!-- Custom Animated Banner (Hosted in Repo) -->
+  <img src="./banner.svg" alt="Shreya Raj" width="100%" />
 
   <br><br>
 
