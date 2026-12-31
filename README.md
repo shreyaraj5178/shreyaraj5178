@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Live Animated Waving Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9D174D,100:1E293B&height=200&section=header&text=Shreya%20Raj&fontSize=55&fontColor=FCE7F3&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20@%20KIIT%20%7C%20Web%20Dev%20%26%20Software%20Engineering&descAlignY=62&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=9D174D&height=180&section=header&text=Shreya%20Raj&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20at%20KIIT%20-%20Web%20Dev%20and%20Software%20Engineering&descAlignY=62&descSize=18" width="100%" />
 
   <!-- Live Typing Effect -->
   <a href="https://git.io/typing-svg">
