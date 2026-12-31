@@ -1,7 +1,12 @@
 <div align="center">
 
-  <!-- Custom Canva Banner -->
-  <img src="https://raw.githubusercontent.com/shreyaraj5178/shreyaraj5178/main/banner.png" alt="Shreya Raj Banner" width="100%" />
+  <!-- Live Animated Waving Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9D174D,100:1E293B&height=200&section=header&text=Shreya%20Raj&fontSize=55&fontColor=FCE7F3&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20@%20KIIT%20%7C%20Web%20Dev%20%26%20Software%20Engineering&descAlignY=62&descSize=18" width="100%" />
+
+  <!-- Live Typing Effect -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=9D174D&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Shreya+Raj+%E2%9C%A8;Building+clean+web+experiences+%F0%9F%92%BB;Exploring+HTML%2C+CSS%2C+Python%2C+SQL+%26+C;Learning+%26+improving+one+commit+at+a+time+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
 
   <br><br>
 
@@ -24,21 +29,20 @@
 
   <br><br>
 
-  <h3>Hi, I'm Shreya Raj ✨</h3>
   <p>
-    First-year <b>B.Tech CSE</b> student at <b>KIIT</b>.<br>
-    Building clean web experiences by day, creating styling & lifestyle vlogs by night.
+    First-year <b>B.Tech CSE</b> student at <b>KIIT University</b>.<br>
+    Exploring web development, software engineering, and building clean, functional projects.
   </p>
 
 </div>
 
 ---
 
-### What I Do
+### What I'm Focusing On
 
-- 💻 **Web Dev & Software Engineering:** Crafting responsive layouts with HTML & CSS and exploring Python, SQL, and C.
-- 🎀 **Styling & Makeup:** Sharing everyday aesthetic outfits, beauty looks, and creative moodboards.
-- 🎥 **Vlogging & Content Creation:** Documenting college life, coding journeys, and visual storytelling.
+- 💻 **Web Development:** Building responsive layouts and UI using HTML & CSS.
+- ⚙️ **Programming & Fundamentals:** Practicing problem-solving with C, Python, and SQL.
+- 🚀 **Currently Learning:** Version control with Git & GitHub, and modern frontend workflows.
 
 ---
 
@@ -50,16 +54,6 @@
 
 ---
 
-### Creative Toolkit
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Canva-F3E8FF?style=for-the-badge&logo=canva&logoColor=6B21A8" alt="Canva" />
-  <img src="https://img.shields.io/badge/Video_Editing-FCE7F3?style=for-the-badge&logo=youtube&logoColor=9D174D" alt="Video Editing" />
-  <img src="https://img.shields.io/badge/Styling_&_Moodboards-F3E8FF?style=for-the-badge&logoColor=6B21A8" alt="Styling" />
-</p>
-
----
-
 <div align="center">
-  <i>currently building & documenting the journey 🤍</i>
+  <i>learning, building, and improving one commit at a time ✨</i>
 </div>
